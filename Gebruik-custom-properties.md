@@ -3,7 +3,7 @@
 Ik heb uit mijn livingstyle guide de buttons gepakt. Hetis handig om bij deze buttons custom buttons te gebruiken voor de kleuren. De primaire secundaire en tertaire kleuren worden namelijk zowel op de buttons gebruikt als over de gehele website.
 
 In mijn code is te zien hoe ik een root aanmaak waarin ik zowel de primaire, secundaire als tertiare kleur aanmaak als een variabele.
-`:root {
+```:root {
 
     --text-color-1: #fff;
 
@@ -16,7 +16,7 @@ In mijn code is te zien hoe ik een root aanmaak waarin ik zowel de primaire, sec
     --secundair: #384B61;
 
     --primary: #4ECD5D;
-}`
+}```
 
 Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe ik dit gedaan heb is hieronder te zien in de code:
 `/*Contact knop*/
