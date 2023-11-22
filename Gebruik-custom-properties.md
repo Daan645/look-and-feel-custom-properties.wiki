@@ -15,7 +15,8 @@ In mijn code is te zien hoe ik een root aanmaak waarin ik zowel de primaire, sec
 ```
 
 Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe ik dit gedaan heb is hieronder te zien in de code:
-`/*Contact knop*/
+```
+/*Contact knop*/
 .secondary {
 
     background-color:var(--primary);
@@ -73,7 +74,8 @@ Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe 
 
     transition: 0.5s;
 
-}`
+}
+```
 
 ## Structuur
 Ik heb voor de structuur van mijn CSS alle elementen van boven naar beneden op goede volgorde gezet. Als er bijvoorbeeld een button boven aan de website staat staat deze ook als eerste in de CSS omdat deze van boven naar beneden leest net het zo makkelijker te vinden is. Boven aan heb ik de root gezet omdat deze globaal voor de hele pagina gebruikt wordt. Ook heb ik met comments geplaatst bij welk element een class hoort.
