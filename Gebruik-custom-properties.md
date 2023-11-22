@@ -1,5 +1,5 @@
 ## gebruik van variabelen in mijn css
-![image](https://github.com/Daan645/look-and-feel-custom-properties/assets/54812898/e79a3117-719d-480f-934f-23e559011b04)
+![image](https://github.com/Daan645/look-and-feel-custom-properties/assets/54812898/e79a3117-719d-480f-934f-23e559011b04)</br>
 Ik heb uit mijn livingstyle guide de buttons gepakt. Hetis handig om bij deze buttons custom buttons te gebruiken voor de kleuren. De primaire secundaire en tertaire kleuren worden namelijk zowel op de buttons gebruikt als over de gehele website.
 
 In mijn code is te zien hoe ik een root aanmaak waarin ik zowel de primaire, secundaire als tertiare kleur aanmaak als een variabele.
@@ -18,24 +18,16 @@ Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe 
 ```
 /*Contact knop*/
 .secondary {
-
     background-color:var(--primary);
-
     color: white;
-
     font-weight: 900;
-
     border-radius: 10px;
-
     border: 0;
-
     cursor: pointer;
 }
 
 .secondary:hover {
-
     color: var(--text-color-2);
-
 }
 /*einde contactknop einde*/
 
@@ -53,27 +45,16 @@ Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe 
 /*einde lees verder knop*/
 
 /*Send knop*/
-
 .send{
-
     width: 20%;
-
     background: var(--tertiar);
-
     color: #ffffff;
-
     border: none;
-
     cursor: pointer;
-
     padding: 10px;
-
     font-size: 18px;
-
     border: 1px solid var(--tertiar);
-
     transition: 0.5s;
-
 }
 ```
 
