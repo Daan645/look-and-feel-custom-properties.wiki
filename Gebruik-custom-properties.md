@@ -5,12 +5,18 @@ Ik heb uit mijn livingstyle guide de buttons gepakt. Hetis handig om bij deze bu
 In mijn code is te zien hoe ik een root aanmaak waarin ik zowel de primaire, secundaire als tertiare kleur aanmaak als een variabele.
 ```
 :root {
+    /*colors*/
     --text-color-1: #fff;
     --darkwhite: #D9D9D9;
     --text-color-2: #000;
     --tertiar: #7FAEC5;
     --secundair: #384B61;
     --primary: #4ECD5D;
+/*text properties*/
+    --text-size: 1em; /*fontSize*/
+    --text-font: "Calibri", sans-serif; /*FontFamily for text*/
+
+
 }
 ```
 
@@ -25,12 +31,10 @@ Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe 
     border: 0;
     cursor: pointer;
 }
-
 .secondary:hover {
     color: var(--text-color-2);
 }
 /*einde contactknop einde*/
-
 
 /*Lees verder knop*/
 .readmore{
@@ -56,6 +60,14 @@ Vervolgens heb ik de variabelen opgeroepen en gebruikt in alle 3 de buttons hoe 
     border: 1px solid var(--tertiar);
     transition: 0.5s;
 }
+/*einde send knop*/
+
+/*Every button*/
+.readmore, .secondary, .readmore, .send{
+    font-family: var(--text-font);
+    font-size: var(--text-size);
+}
+
 ```
 
 ## Structuur
